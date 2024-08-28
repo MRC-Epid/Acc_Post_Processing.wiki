@@ -43,7 +43,7 @@ Before being able to execute the script through the batch file it needs editing 
 
 > > > 2.3 Copy the directory from here into the "" in the batch file.
 
-3. Within the second "" add folder path to the Wave_PostProcessingOrchestra_v1.2.py file. 
+3. Within the second "" add folder path for the Wave_PostProcessingOrchestra_v1.2.py file. 
 
 4. Save the text file (Ctrl + s or File > Save)
 
@@ -87,7 +87,12 @@ After editing the config.py file open the Wave_PostProcessingOrchestra.py file i
 
 Once you have specified which parts to run save the file (Ctrl + s or File > Save) and close the file. The script is now ready to run.
 
+## Run script
+1. To run the script double click the 'Wave_PostProcessing.bat" file. 
 
+3. Messages will display at the bottom of PyCharm showing the progress of running through the different parts of the file. 
+
+![image](https://github.com/user-attachments/assets/5fa58d18-0292-4605-9eb9-f0374d6b8a7f)
 
  
 
