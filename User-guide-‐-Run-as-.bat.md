@@ -5,12 +5,12 @@ In order to run the Wave Post Processing code as a .bat file you need Python alr
 
 ## Prepare folder structure
 Create the following folders in your study folder (if not already created when running Wave). Different names can be used but the following is suggested:
-_analysis: Python script should be saved in here once downloaded from GitHub.
-_data: Folder holds data that are being processed (Used when processing through Wave) 
-_feedback
-_logs: When running Wave Post Processing a verification checks and data QC with be outputted to this folder (optional if these part of the script is being run) 
-_releases: The release files will be outputted to this folder together with a data dictionary.
-_results: The results from processing through Wave should be saved here. Results from Wave Post Processing will be saved in here in subfolders, that are created when running script. 
+* _analysis: Python script should be saved in here once downloaded from GitHub.
+* _data: Folder holds data that are being processed (Used when processing through Wave) 
+* _feedback
+* _logs: When running Wave Post Processing a verification checks and data QC with be outputted to this folder (optional if these part of the script is being run) 
+* _releases: The release files will be outputted to this folder together with a data dictionary.
+* _results: The results from processing through Wave should be saved here. Results from Wave Post Processing will be saved in here in subfolders, that are created when running script.
 
 ![image](https://github.com/user-attachments/assets/d81b113a-d333-43ad-a587-89f917082262)
 
