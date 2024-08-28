@@ -5,6 +5,7 @@ The config file is used to specify project specific settings that are used acros
 ## Orchestra file
 The Wave Post Processing code is run through an orchestra file. Using an orchestrator file makes is possible to run multiple Python files with "switches" to turn them on or off, which allows the user to manage all scripts from a single point. By turning the different parts of the code on/off it is possible to only run part of the code or the full code dependent on the need. See below for description of the individual parts/scripts. 
 
+
 ## Description of sections of Wave Post Processing code
 
 ### **Filelist_Generation:**
