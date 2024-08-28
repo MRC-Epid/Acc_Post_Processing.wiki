@@ -32,7 +32,7 @@ The PyCharm environment need to be prepared before being able to run the scripts
 
 ![image](https://github.com/user-attachments/assets/8f918375-f71a-4e43-b7c4-30685faabd75)
 
-** Add Python Interpreter **
+**Add Python Interpreter**
 Before running the script for the first time a Python Interpreter needs to be added. Once the config.py file is open in Pycharm a message will appear at the top reading "Configure Python Interpreter", click this then select the python interpreter that is suggested (has python.exe in directory name).  
 
 ![image](https://github.com/user-attachments/assets/e1758d80-fd90-45a7-9bb1-ff4473782d70)
@@ -56,7 +56,7 @@ Some Python packages must be installed to be able to run the script.
 
 ![image](https://github.com/user-attachments/assets/370510d1-6540-44d8-8db7-17562a79bf3b)
 
-** At this point everything that needs installing has been installed and should not need to be run again for this project. **
+**At this point everything that needs installing has been installed and should not need to be run again for this project.**
 
 ## Editing the script
 Project specific settings for post processing should be edited before executing the script. The only files in the project that will ever need editing is the Config.py and the Wave_PostProcessingOrchestra.py. Open the scripts in PyCharm to be able to edit them.  
@@ -68,7 +68,7 @@ When entering the folder directories make sure to use "/" in between folder name
 
 After editing the config.py file open the Wave_PostProcessingOrchestra.py file.  
 
-* **Wave_PostProcessingOrchestra file:** This file will run the separate parts of the Post Processing Code. In this file you need to edit which parts of the code you want to run. In the section **SWITCHES** change the RUN_ variables to **'Yes'** if you wish to run this part and **'No'** if you do not wish to run this part. Some parts can run independently of the others and some requires other parts to have run, you can also choose to run all parts at the same time. See ??? for a description of the different parts of the script.   
+* **Wave_PostProcessingOrchestra file:** This file will run the separate parts of the Post Processing Code. In this file you need to edit which parts of the code you wish to run. In the section **SWITCHES** change the RUN_ variables to **'Yes'** if you wish to run this part and **'No'** if you do not wish to run this part. Some parts can run independently of the others and some requires other parts to have run. You can choose to run all parts at the same time. See ??? for a description of the different parts of the script.   
 
 ![image](https://github.com/user-attachments/assets/cfb3ef8b-d42d-41d8-b086-d48f934ec3e7)
 
