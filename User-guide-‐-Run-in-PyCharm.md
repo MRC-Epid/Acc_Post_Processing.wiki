@@ -46,7 +46,9 @@ If the above message does not appear navigate to File > Settings > Project: conf
 ![image](https://github.com/user-attachments/assets/95e18854-9f3f-449c-9714-9ff0381d7036)
 
 **Installing Requirements**
-Some Python packages must be installed to be able to run the script. Click "Terminal" at the bottom of the PyCharm page and write `pip install -r requirements.txt' and press "Enter". In the terminal it should now display the process of downloading the packages. Let it run until all packages have been installed, which will be indicated by the display of the folder directory for where the script is saved. 
+Some Python packages must be installed to be able to run the script. 
+1. Click "Terminal" at the bottom left hand corner of PyCharm. This will open/display the directory where the scripts are saved.
+2. Write `pip install -r requirements.txt' and press "Enter". The requirements.txt contains all packages needed to run the script. In the terminal it should now display the process of downloading the packages. The installation of the packages is complete when the original line with the folder directory appears again with the ">" at the end. This should take a couple of minutes. 
 
 ![image](https://github.com/user-attachments/assets/a690b088-413f-44aa-85e1-3712cf1ef5bf)
 
@@ -54,11 +56,15 @@ Some Python packages must be installed to be able to run the script. Click "Term
 
 ![image](https://github.com/user-attachments/assets/370510d1-6540-44d8-8db7-17562a79bf3b)
 
+** At this point everything that needs installing has been installed and should not need to be run again for this project. **
+
 ## Editing the script
 Project specific settings for post processing should be edited before executing the script. The only files in the project that will ever need editing is the Config.py and the Wave_PostProcessingOrchestra.py. Open the scripts in PyCharm to be able to edit them.  
 
 * **Config file:** This file contains all study specific settings for post processing. The settings are commented to explain their use and variables that should be edited are clearly marked with "EDIT" whereas variables that does not need editing are marked with "DO NOT EDIT".
 When entering the folder directories make sure to use "/" in between folder names rather than "\", e.g., 'H:study_name/_analysis/Wave_PostProcessing-master'. Once all changes have been made save the file (Ctrl + s or File > Save All) and then close the config.py file. 
+
+**The config.py file is now edited to the project specific settings and should not need editing again for this project unless you wish to change some of the settings throughout the study. The only variable that you may wish to edit after the first run is the "ONLY_NEW_FILES" variables if this was set to 'No' (Run all files) for the first run but for the second (and onwards) run you only wish to run new files, this can be edited to 'Yes'.**  
 
 After editing the config.py file open the Wave_PostProcessingOrchestra.py file.  
 
