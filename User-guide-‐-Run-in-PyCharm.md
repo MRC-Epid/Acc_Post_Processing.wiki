@@ -82,7 +82,7 @@ at the top of the page. This will run the script.
 
 ![image](https://github.com/user-attachments/assets/9c345e51-5924-4a32-9c58-a298dc8caf3b)
 
-   -Alternatively to run the script navigate to 'Run' and select "Run Wave_PostProcessingOrchestra_v1.2.py". 
+   - Alternatively to run the script navigate to 'Run' and select "Run Wave_PostProcessingOrchestra_v1.2.py". 
 
 ![image](https://github.com/user-attachments/assets/99f699c4-132e-4a43-952f-2f3c481cd615)
 
