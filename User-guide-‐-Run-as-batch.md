@@ -83,9 +83,11 @@ After editing the config.py file open the Wave_PostProcessingOrchestra.py file i
 
 * **Wave_PostProcessingOrchestra file:** This file will run the separate parts of the Post Processing Code. In this file you need to edit which parts of the code you wish to run. In the section **SWITCHES** change the RUN_ variables to **'Yes'** if you wish to run this part and **'No'** if you do not wish to run this part. Some parts can run independently of the others and some requires other parts to have run. You can choose to run all parts at the same time. See ??? for a description of the different parts of the script.   
 
-![image](https://github.com/user-attachments/assets/cfb3ef8b-d42d-41d8-b086-d48f934ec3e7)
+![image](https://github.com/user-attachments/assets/e0a158f2-d1c8-4b8c-b5c1-a5891c52fb79)
 
 Once you have specified which parts to run save the file (Ctrl + s or File > Save) and close the file. The script is now ready to run.
+
+
 
  
 
