@@ -1,5 +1,5 @@
 ## Required software 
-In order to run the Wave Post Processing code as a .bat file you need Python already installed. If not already installed, please click the link below to install it. Make sure to install the correct version for your operating system. It is recommended to download Python 3.12. Future versions may be incompatible, although will be tested as they are released.
+In order to run the Wave Post Processing code as a batch file you need Python already installed. If not already installed, please click the link below to install it. Make sure to install the correct version for your operating system. It is recommended to download Python 3.12. Future versions may be incompatible, although will be tested as they are released.
 
 * [Python](https://www.python.org/downloads/).
 
