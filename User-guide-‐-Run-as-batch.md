@@ -90,10 +90,13 @@ Once you have specified which parts to run save the file (Ctrl + s or File > Sav
 ## Run script
 1. To run the script double click the 'Wave_PostProcessing.bat" file. 
 
-3. Messages will display at the bottom of PyCharm showing the progress of running through the different parts of the file. 
+2. Messages will display in the Command Prompt window showing the progress of running through the different parts of the file. 
 
-![image](https://github.com/user-attachments/assets/5fa58d18-0292-4605-9eb9-f0374d6b8a7f)
+![image](https://github.com/user-attachments/assets/2a07510c-91c2-4e01-87b3-85f1db01edb3)
 
+3. A message will be displayed indicating that the script is done running. To close the Command Prompt window press any key on the keyboard to close the script.  
+
+![image](https://github.com/user-attachments/assets/d27deb60-7f63-4336-99c2-2262da061b85)
  
 
 
