@@ -51,17 +51,17 @@ Before being able to execute the script through the batch file it needs editing 
 Some Python packages must be installed to be able to run the script. The required packages are specified in the requirements.txt file in the analysis folder. Follow the steps below to install the packages.
 1. Open Command Prompt (see above on how to do this)
 2. Navigate to the folder where the requirements file is saved:
-  - First navigate to the drive where the project folder is saved. Do this by typing the drive and then enter; 
+  - First navigate to the drive where the project folder is saved. Do this by typing the drive followed by ":" and then enter; 
 
 ![image](https://github.com/user-attachments/assets/be533838-fe4b-482e-8e7e-c0ea28391dfb)
 
-  - Navigate to the analysis folder by typing 'cd folder_path\Wave_PostProcessing-master' and then enter. 
+  - When on the correct drive navigate to the analysis folder by typing 'cd folder_path\Wave_PostProcessing-master' and then enter. 
 
 ![image](https://github.com/user-attachments/assets/9f371f06-df44-4c93-8ec8-3946817d82bd)
 
-  - It should not display the correct folder path. 
+  - It should now display the correct folder path. 
 
-3. Use the following command to install the packages in the requirements.txt file: 'pip install -r requirements.txt'
+3. Use the following command to install the packages in the requirements.txt file: 'pip install -r requirements.txt' followed by enter.
 
 ![image](https://github.com/user-attachments/assets/e153a888-7e9d-45e8-8a6b-7ffa1f75c783)
 
