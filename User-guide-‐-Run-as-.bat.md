@@ -22,3 +22,32 @@ Create the following folders in your study folder (if not already created when r
 4. Unzip the folder leaving it called Wave-PostProcessing-master
    - Make sure when unzipping it does not leave a further "Wave_PostProcessing-master" folder as a sub folder (as the rest of the instructions are for just one level of subfolders). To ensure this click "Browse" Selecting a Destination for the extracted files and navigate to the "_analysis" folder.
 5. When unzipped the .zip folder can be deleted. 
+
+## Preparing batch file
+A batch file is a text file that contains a list of commands for your computer to run automatically. The file has the extension .bat. By double clicking the batch file your computer will run the python scripts without having to interact with a python interpreter (e.g., PyCharm). 
+
+Before being able to execute the script through the batch file it needs editing to work you the project specific code. Follow the instructions below to edit it:
+1. Open the "Wave_PostProcessing.bat" file in the _analysis folder in a notepad. (Right click file >  Edit with Notepad (++), any version of notepad is fine).
+
+![image](https://github.com/user-attachments/assets/904a72be-3d03-467f-86b9-33cc96ccb51f)
+
+2. Within the first "" add the folder directory for where python (python.exe) is saved). 
+   - To find the directory for python:
+> > > 2.1 Open Command Prompt: On Windows, click on the Start menu, type "cmd" or "Command Prompt" into the search bar, and press Enter or click on the "Command Prompt"
+
+![image](https://github.com/user-attachments/assets/a71c2722-dd2b-4ce2-97dd-a8b34480e46f)
+
+> > > 2.2 In Command Prompt type 'where python' and press Enter. This will give you the folder location for your python installation.
+
+![image](https://github.com/user-attachments/assets/c0f8a00c-a9dd-49e9-bcec-a3bd0862a832)
+
+> > > 2.3 Copy the directory from here into the "" in the batch file.
+
+3. Within the second "" add folder path to the Wave_PostProcessingOrchestra_v1.2.py file. 
+
+
+4. Save the text file (Ctrl + s or File > Save)
+
+
+
+
