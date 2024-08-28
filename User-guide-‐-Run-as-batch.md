@@ -45,9 +45,39 @@ Before being able to execute the script through the batch file it needs editing 
 
 3. Within the second "" add folder path to the Wave_PostProcessingOrchestra_v1.2.py file. 
 
-
 4. Save the text file (Ctrl + s or File > Save)
 
+## Installing Requirements
+Some Python packages must be installed to be able to run the script. The required packages are specified in the requirements.txt file in the analysis folder. Follow the steps below to install the packages.
+1. Open Command Prompt (see above on how to do this)
+2. Navigate to the folder where the requirements file is saved:
+  - First navigate to the drive where the project folder is saved. Do this by typing the drive and then enter; 
+
+![image](https://github.com/user-attachments/assets/be533838-fe4b-482e-8e7e-c0ea28391dfb)
+
+  - Navigate to the analysis folder by typing 'cd folder_path\Wave_PostProcessing-master' and then enter. 
+
+![image](https://github.com/user-attachments/assets/9f371f06-df44-4c93-8ec8-3946817d82bd)
+
+  - It should not display the correct folder path. 
+
+3. Use the following command to install the packages in the requirements.txt file: 'pip install -r requirements.txt'
+
+![image](https://github.com/user-attachments/assets/e153a888-7e9d-45e8-8a6b-7ffa1f75c783)
+
+4. The command prompt should now run through all the necessary packages. 
+
+
+
+2. Write `pip install -r requirements.txt' and press "Enter". The requirements.txt contains all packages needed to run the script. In the terminal it should now display the process of downloading the packages. The installation of the packages is complete when the original line with the folder directory appears again with the ">" at the end. This should take a couple of minutes. 
+
+![image](https://github.com/user-attachments/assets/a690b088-413f-44aa-85e1-3712cf1ef5bf)
+
+![image](https://github.com/user-attachments/assets/9fca5dd4-a515-41a5-9af2-2da1d8e92cd9)
+
+![image](https://github.com/user-attachments/assets/370510d1-6540-44d8-8db7-17562a79bf3b)
+
+**At this point everything that needs installing has been installed and should not need to be run again for this project.**
 
 
 
