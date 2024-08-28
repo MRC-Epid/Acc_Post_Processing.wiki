@@ -66,7 +66,7 @@ After editing the config.py file open the Wave_PostProcessingOrchestra.py file.
 
 Once you have specified which parts to run save the script and it is now ready to run. 
 
-##Run script
+## Run script
 1. Open the Wave_PostProcessingOrchestra.py file in PyCharm (If not already open). 
 2. To run the script click the 
 ![image](https://github.com/user-attachments/assets/15f6a26d-e15e-4d67-82cc-0ade22f03b05)
