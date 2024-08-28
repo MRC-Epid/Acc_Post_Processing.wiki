@@ -16,6 +16,8 @@ _logs: When running Wave Post Processing a verification checks and data QC with 
 _releases: The release files will be outputted to this folder together with a data dictionary.
 _results: The results from processing through Wave should be saved here. Results from Wave Post Processing will be saved in here in subfolders, that are created when running script. 
 
+![image](https://github.com/user-attachments/assets/d81b113a-d333-43ad-a587-89f917082262)
+
 ## Download Wave Post Processing Code
 1. Navigate to Wave Post Processing main page on GitHub [here](https://github.com/CAS254/Wave_PostProcessing)
 2. Click <img width="82" alt="image" src="https://github.com/user-attachments/assets/ad0d8075-fcdd-4fa4-ba1a-23b6d21187e7"> and then "Download ZIP". 
