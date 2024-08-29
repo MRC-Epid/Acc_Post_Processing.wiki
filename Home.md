@@ -22,6 +22,12 @@
     - [Run script](User-guide-‐-Run-as-batch#Run-script)
 * [User guide - Run in PyCharm](User-guide-‐-Run-in-PyCharm)
     - [PyCharm](User-guide-‐-Run-in-PyCharm#PyCharm)
+    - [Required software](User-guide-‐-Run-in-PyCharm#Required-software)
+    - [Prepare folder structure](User-guide-‐-Run-in-PyCharm#Prepare-folder-structure)
+    - [Download Wave Post Processing Code](User-guide-‐-Run-in-PyCharm#Download-Wave-Post-Processing-Code)
+    - [Preparing PyCharm](User-guide-‐-Run-in-PyCharm#Preparing-PyCharm)
+    - [Editing the script](User-guide-‐-Run-in-PyCharm#Editing-the-script)
+    - [Run script](User-guide-‐-Run-in-PyCharm#Run-script)
 
 
 
