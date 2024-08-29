@@ -13,6 +13,15 @@
     - [Data_QC](Explanation-of-code#Data_QC)
     - [Housekeeping](Explanation-of-code#Housekeeping)
 * [User guide - Run as batch](User-guide-‐-Run-as-batch)
+    - [Required software](User-guide-‐-Run-as-batch#Required-software)
+    - [Prepare folder structure](User-guide-‐-Run-as-batch#Prepare-folder-structure)
+    - [Download Wave Post Processing Code](User-guide-‐-Run-as-batch#Download-Wave-Post-Processing-Code)
+    - [Preparing batch file](User-guide-‐-Run-as-batch#Preparing-batch-file)
+    - [Installing Requirements](User-guide-‐-Run-as-batch#Installing-Requirements)
+    - [Editing the script](User-guide-‐-Run-as-batch#Editing-the-script)
+    - [Run script](User-guide-‐-Run-as-batch#Run-script)
+
+
 
 
 
