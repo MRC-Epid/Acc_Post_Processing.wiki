@@ -1,6 +1,7 @@
 ## Table of Contents
 * [Introduction](#Introduction)
 * [Explanation of code](Explanation-of-code)
+  - [Config file](Explanation-of-code#Config-file)
 
 
 
