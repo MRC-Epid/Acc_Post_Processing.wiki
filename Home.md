@@ -20,6 +20,9 @@
     - [Installing Requirements](User-guide-‐-Run-as-batch#Installing-Requirements)
     - [Editing the script](User-guide-‐-Run-as-batch#Editing-the-script)
     - [Run script](User-guide-‐-Run-as-batch#Run-script)
+* [User guide - Run in PyCharm](User-guide-‐-Run-in-PyCharm)
+    - [PyCharm](User-guide-‐-Run-in-PyCharm#PyCharm)
+
 
 
 
