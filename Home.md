@@ -6,7 +6,7 @@
   - [Description of sections of Wave Post Processing code](Explanation-of-code#Description-of-sections-of-Wave-Post-Processing-code)
     - [Filelist_Generation](Explanation-of-code#Filelist_Generation)
     - [Generic_exh_postprocessing](Explanation-of-code#Generic_exh_postprocessing)
-    - [Collapse_Results_ToSummary/Collapse_Results_ToDaily](Explanation-of-code#Collapse_Results_ToSummary/Collapse_Results_ToDaily)
+    - [Collapse_Results_ToSummary/Collapse_Results_ToDaily](Explanation-of-code#Collapse_Results_ToSummaryCollapse_Results_ToDaily)
     - [Appending_Summary_Files/Appending_Daily_Files/Appending_Hourly_Files](Explanation-of-code#Appending_Summary_Files/Appending_Daily_Files/Appending_Hourly_Files)
     - [Verification_Checks](Explanation-of-code#Verification_Checks)
     - [Prepare_Summary_Releases/Prepare_Daily_Releases/Prepare_Hourly_Releases](Explanation-of-code#Prepare_Summary_Releases/Prepare_Daily_Releases/Prepare_Hourly_Releases)
