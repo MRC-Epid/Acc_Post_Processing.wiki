@@ -12,7 +12,7 @@
     - [Prepare_Summary_Releases/Prepare_Daily_Releases/Prepare_Hourly_Releases](Explanation-of-code#Prepare_Summary_ReleasesPrepare_Daily_ReleasesPrepare_Hourly_Releases)
     - [Data_QC](Explanation-of-code#Data_QC)
     - [Housekeeping](Explanation-of-code#Housekeeping)
-* [User guide - Run as batch](#User-guide-run-as-batch
+* [User guide - Run as batch](#User-guide-run-as-batch)
 
 
 
