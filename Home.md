@@ -1,6 +1,6 @@
 ## Table of Contents
 * [Introduction](#Introduction)
-* [Explanation of code](#explanation-of-code)
+* [Explanation of code](Explanation-of-code)
 
 
 
